@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desarrollo de Aplicaciones Móviles</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!--El <header> agrupa lo que identifica la página y el <nav> agrupa los enlaces para moverse por la web, así los buscadores y lectores de pantalla entienden que eso es la cabecera y el menú -->
+    <header>
+    <nav>
+        <div class="logo">
+            <h1>Desarrollo de Aplicaciones Móviles</h1>
+        </div>
+        <button class="menu-toggle" id="menuToggle">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#programa">Programa Educativo</a></li>
+            <li><a href="#asignatura">Asignatura</a></li>
+            <li><a href="#unidades">Unidades</a></li>
+            <li><a href="#SistemasOperativos">Sistemas Operativos</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <!--Todo lo importante que el usuario vino a ver va dentro de <main>. No debería haber más de un <main> en la página porque representa la idea principal del documentoB-->
+    <main>
+
+
+        <!--Uso <section> cuando quiero separar partes del tema, como capítulos o secciones del contenido; cada una tiene un encabezado propio -->
+        <section id="programa" class="content-section">
+    <div class="container two-column">
+
+
+        <div class="program-info">
+            <h2>Programa Educativo</h2>
+
+            <!-- Cada <article> es una pieza independiente (por ejemplo la misión), se puede compartir o leer fuera de contexto y sigue teniendo sentido-->
+            <article class="content-block">
+                <p><strong>Licenciatura en Ingeniería en Tecnologías de la Información e Innovación Digital</strong></p>
+
+                <p><strong>Misión:</strong> Formar profesionistas integrales bajo un modelo educativo basado en competencias, con conocimientos, habilidades y valores capaces de aplicar tecnologías de la información para solucionar necesidades del entorno.</p>
+
+                <p><strong>Objetivo:</strong> Formar ingenieros competentes en la implementación y administración de soluciones tecnológicas con una visión amplia de la ciencia y las nuevas tecnologías.</p>
+            </article>
+
+            <!--Pongo aquí cosas extras o datos rápidos que ayudan al lector sin interrumpir el flujo principal del artículo con la etiqueta <aside> -->
+            <aside class="extra-info">
+                <h3>Universidad</h3>
+                <p>Universidad Politécnica de Sinaloa</p>
+
+                <h3>Cuatrimestre</h3>
+                <p>4to Cuatrimestre</p>
+            </aside>
+        </div>
+
+        <div class="program-video">
+            <figure>
+                <video src="videos/videoplayback.mp4" controls></video>
+                <figcaption>Introducción a las Tecnologías de la Información</figcaption>
+            </figure>
+        </div>
+
+    </div>
+</section>
+
+        <!--Otra <section> para la información de la asignatura. Cada sección tiene su propósito temático y ayuda a estructurar el contenido para accesibilidad -->
+        <section id="asignatura" class="content-section">
+            <div class="container">
+                <h2>Información de la Asignatura</h2>
+
+                <div class="info-container">
+                    <!-- Uso <article> para cada bloque que está bien definido -->
+                    <article class="info-item">
+                        <h3>Nombre de la Asignatura</h3>
+                        <p>Desarrollo de Aplicaciones Móviles</p>
+                    </article>
+
+                    <article class="info-item">
+                        <h3>Profesor</h3>
+                        <p>Ramón Patricio Velázquez Cuadras</p>
+                    </article>
+
+                    <article class="info-item">
+                        <h3>Propósito de Aprendizaje</h3>
+                        <p>El estudiante desarrollará aplicaciones móviles mediante lenguajes de programación, entornos de desarrollo, diseño de interfaces de usuario, arquitecturas y patrones de diseño para su publicación en plataformas digitales.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!--Aquí cada unidad es un <article> porque son unidades independientes que podrían listarse o compartirse por separado -->
+        <section id="unidades" class="content-section">
+            <div class="container">
+                <h2>Unidades de Aprendizaje</h2>
+
+                <div class="units-container">
+
+                    <article class="unit-item">
+                        <div class="unit-header">
+                            <h3>I. Introducción al desarrollo de aplicaciones móviles</h3>
+                            <span class="hours">18 horas</span>
+                        </div>
+                        <div class="topics">
+                            <h4>Temas principales:</h4>
+                            <ul>
+                                <li>Sistemas operativos móviles</li>
+                                <li>Aplicaciones nativas y multiplataforma</li>
+                                <li>Hardware de dispositivos móviles</li>
+                                <li>Lenguajes de programación móvil</li>
+                                <li>Entornos de desarrollo nativo</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="unit-item">
+                        <div class="unit-header">
+                            <h3>II. Diseño de aplicaciones móviles</h3>
+                            <span class="hours">24 horas</span>
+                        </div>
+                        <div class="topics">
+                            <h4>Temas principales:</h4>
+                            <ul>
+                                <li>Diseño de interfaces de usuario</li>
+                                <li>Guías de estilo y componentes visuales</li>
+                                <li>Arquitecturas de desarrollo móvil</li>
+                                <li>Patrones de diseño</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="unit-item">
+                        <div class="unit-header">
+                            <h3>III. Programación de aplicaciones móviles</h3>
+                            <span class="hours">36 horas</span>
+                        </div>
+                        <div class="topics">
+                            <h4>Temas principales:</h4>
+                            <ul>
+                                <li>Control de versiones</li>
+                                <li>Persistencia y acceso a datos</li>
+                                <li>Gestión de sensores</li>
+                                <li>Uso de recursos multimedia</li>
+                                <li>Servicios y notificaciones</li>
+                                <li>Depuración y seguridad</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="unit-item">
+                        <div class="unit-header">
+                            <h3>IV. Publicación de aplicaciones móviles</h3>
+                            <span class="hours">12 horas</span>
+                        </div>
+                        <div class="topics">
+                            <h4>Temas principales:</h4>
+                            <ul>
+                                <li>Empaquetado de aplicaciones</li>
+                                <li>Despliegue en plataformas móviles</li>
+                                <li>Canales de distribución</li>
+                                <li>Validación y requisitos de publicación</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!--Figure/figcaption se usan para imagenes o videos con su texto descriptivo-->
+        <section id="SistemasOperativos" class="content-section">
+            <div class="container">
+                <h2>Sistemas Operativos Moviles</h2>
+
+                <div class="media-gallery">
+                    <figure>
+                        <img src="imagenes/androidlogo.png" alt="Logo de Android">
+                        <figcaption>Android</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="imagenes/applelogo.png" alt="Logo de Apple">
+                        <figcaption>Apple</figcaption>
+                    </figure>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!--Lo pongo en <footer> porque es info del sitio que no cambia el contenido principal, pero es importante tenerla-->
+    <footer>
+        <p>Universidad Politécnica de Sinaloa • Tecnologías de la Información e Innovación Digital</p>
+        <p>Asignatura: Desarrollo de Aplicaciones Móviles</p>
+    </footer>
+
+    <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+    });
+</script>
+
+</body>
+</html>
